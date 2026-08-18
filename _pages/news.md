@@ -43,6 +43,14 @@ li {
 <ul>
   <li>
     <div class="item-wrapper">
+      <img class="bulletptimg" src="/assets/images/news/voxel51.webp">
+      <div class="item-text">
+        <p><b>07/26:</b> I gave a talk about our work on material selection at the <a href="https://voxel51.com/events/london-ai-ml-and-computer-vision-meetup-july-27-2026">AI, ML, and Computer Vision Meetup</a> by Voxel51 at Imperial College London!</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="item-wrapper">
       <img class="bulletptimg" src="/assets/images/news/eg.png">
       <div class="item-text">
         <p><b>07/26:</b> Our work on precise, generative image editing - <a href="https://johnberg1.github.io/resedit">ResEdit</a> - is being presented by <a href="https://johnberg1.github.io/">Canberk</a> at <a href="https://egsr2026.inria.fr/">EGSR 2026</a> in Bordeaux!</p>
