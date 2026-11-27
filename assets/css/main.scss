@@ -25,6 +25,32 @@ $base0f: #d33682 !default;
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+.page__hero--network {
+  aspect-ratio: 2000 / 230;
+  overflow: hidden;
+  background-color: #031e2c;
+
+  .network-banner__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  &.is-network-ready {
+    .page__hero-image {
+      opacity: 0;
+    }
+
+    .network-banner__canvas {
+      opacity: 1;
+    }
+  }
+}
+
 /* Publication list: remove bullets, plus mobile stacking layout */
 .page__content ul li.pub-item {
   list-style: none;

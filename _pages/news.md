@@ -43,6 +43,30 @@ li {
 <ul>
   <li>
     <div class="item-wrapper">
+      <img class="bulletptimg" src="/assets/images/news/200x200/eg27.png" alt="Eurographics 2027">
+      <div class="item-text">
+        <p><b>10/26:</b> I will be serving on the <a href="https://eg2027.isti.cnr.it/ipc/">Technical Papers IPC</a> for <a href="https://eg2027.isti.cnr.it/">Eurographics 2027</a>.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="item-wrapper">
+      <img class="bulletptimg" src="/assets/images/news/200x200/eg27.png" alt="Eurographics 2027">
+      <div class="item-text">
+        <p><b>10/26:</b> I will be co-chairing the <a href="https://eg2027.isti.cnr.it/call-for-doctoral-consortium/">Doctoral Consortium</a> at <a href="https://eg2027.isti.cnr.it/">Eurographics 2027</a> with <a href="https://www.gianmarcocherchi.com/">Gianmarco Cherchi</a>.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="item-wrapper">
+      <img class="bulletptimg" src="/assets/images/news/200x200/mpi.png" alt="Max Planck Institute for Informatics">
+      <div class="item-text">
+        <p><b>09/26:</b> I gave an invited talk at the <a href="https://www.mpi-inf.mpg.de/departments/computer-graphics">Computer Graphics Group</a> at the <a href="https://www.mpi-inf.mpg.de/">Max Planck Institute for Informatics</a>.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="item-wrapper">
       <img class="bulletptimg" src="/assets/images/news/voxel51.webp">
       <div class="item-text">
         <p><b>07/26:</b> I gave a talk about our work on material selection at the <a href="https://voxel51.com/events/london-ai-ml-and-computer-vision-meetup-july-27-2026">AI, ML, and Computer Vision Meetup</a> by Voxel51 at Imperial College London!</p>
