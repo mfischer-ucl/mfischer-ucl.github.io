@@ -456,15 +456,17 @@ Once a user clicks on a material, we perform the following steps:
 
 <br>
 
-<b>Citation</b><br>
-If you find our work useful and use parts or ideas of our paper or code, please cite: <br>
+<b id="citation">Citation</b><br>
+If you find our work useful and use parts or ideas of our paper or code, please cite the <a href="https://doi.org/10.1109/3DV69130.2026.00172">3DV 2026 publication</a>: <br>
 <p class="cite-box" style="margin-top: 5px">
   <span style="font-family: Lucida Console, Courier New, monospace; padding: 10px; font-size: 85%">
-    @article{fischer2024sama, <br>
-        &nbsp;&nbsp;title={SAMa: Material-aware 3D Selection and Segmentation}, <br> 
+    @inproceedings{fischer2026sama, <br>
+        &nbsp;&nbsp;title={Sama: Material-aware 3d selection and segmentation}, <br>
         &nbsp;&nbsp;author={Fischer, Michael and Georgiev, Iliyan and Groueix, Thibault and Kim, Vladimir G and Ritschel, Tobias and Deschaintre, Valentin}, <br>
-        &nbsp;&nbsp;journal={arXiv preprint arXiv:2411.19322}, <br> 
-        &nbsp;&nbsp;year={2024} <br>
+        &nbsp;&nbsp;booktitle={2026 International Conference on 3D Vision (3DV)}, <br>
+        &nbsp;&nbsp;pages={1812--1822}, <br>
+        &nbsp;&nbsp;year={2026}, <br>
+        &nbsp;&nbsp;organization={IEEE} <br>
     }
   </span>
 </p>

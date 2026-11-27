@@ -1,6 +1,72 @@
 <ul class="publist">
 
   <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 0 0 0 -38px;">
+    <video id="pointx-thumbnail" class="pub-thumb" poster="/assets/images/thumb_pointx.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="PointX: moving RGB views with consistent albedo and surface normals." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/pointx/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/thumb_pointx.jpg" alt="PointX RGB view at left, albedo at top right, and surface normals at bottom right.">
+    </video>
+    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>PointX: Multi-View Consistent Intrinsics by Querying Surface Points</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://mlfarinha.github.io/">Miguel Farinha</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://samsartor.com/">Sam Sartor</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://iliyan.com/">Iliyan Georgiev</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://gvecchio.com/">Giuseppe Vecchio</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://ronnie-clark.co.uk/">Ronald Clark</a>,
+          <b>Michael Fischer</b>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/abs/2611.33157">PDF</a>&nbsp;
+        <a class="mybutton" href="https://pointx-paper.github.io/#bibtex">Cite</a>&nbsp;
+        <a class="mybutton" href="https://pointx-paper.github.io/">Project Page</a>
+      </span>
+    </p>
+  </li>
+
+  {% comment %}
+  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+    <img src='/assets/images/thumb_wings.png' alt="WINGS removes objects and inpaints Gaussian splatting scenes." class="pub-thumb" style="height: 140px; width: 220px;"/>
+    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>WINGS: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://noual.github.io/">Noé Lallouet</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://portfolio.exppad.com/research.html">Élie Michel</a>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/pdf/2609.37816">PDF</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/abs/2609.37816">arXiv</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/bibtex/2609.37816">Cite</a>
+      </span>
+    </p>
+  </li>
+
+  {% endcomment %}
+
+  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+    <img src='/assets/images/thumb_overpainting.png' alt="An apple with a localized purple-fur edit made with Overpainting." class="pub-thumb" style="height: 140px; width: 220px;"/>
+    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Overpainting: Localized Context-aware Diffusion Image Editing</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://samsartor.com/">Sam Sartor</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://iliyan.com/">Iliyan Georgiev</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://valentin.deschaintre.fr/">Valentin Deschaintre</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://www.cs.wm.edu/~ppeers/">Pieter Peers</a>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/abs/2609.10811">PDF</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/bibtex/2609.10811">Cite</a>&nbsp;
+        <a class="mybutton" href="https://github.com/overpainting/overpainting-evaluation/blob/main/testset/cases.csv">Test Set</a>&nbsp;
+        <a class="mybutton" href="https://overpainting.github.io/">Project Page</a>
+      </span>
+    </p>
+  </li>
+
+  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
     <img src='/assets/images/thumb_fide.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
     <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Feature-Guided Diffusion for Non-Differentiable Inverse Rendering</b></span>
     <br style="display: block; margin-top: -3px">
@@ -13,13 +79,14 @@
       <span style="font-size: 15px;">arXiv preprint<br></span>
       <span style="font-size: 11px;">
         <a class="mybutton" href="https://arxiv.org/abs/2607.17411">PDF</a>&nbsp;
+        <a class="mybutton" href="https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=https%3A%2F%2Farxiv.org%2Fabs%2F2607.17411&btnG=">Cite</a>
       </span>
     </p>
   </li>
 
   <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
     <img src='/assets/images/thumb_resedit_v2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>ResEdit: Residual embeddings for precise generative image editing</b></span>
+    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>ResEdit: Residual Embeddings for Precise Generative Image Editing</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://johnberg1.github.io/">Canberk Baykal</a>,
@@ -87,7 +154,10 @@
   </li>
 
   <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <img src='/assets/images/sama/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
+    <video id="sama-thumbnail" class="pub-thumb" poster="/assets/images/sama/thumbnail-video.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="SAMa: clicking an excavator selects its material, which stays selected as the model rotates." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/sama/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/sama/thumbnail-video.jpg" alt="An excavator with its selected material highlighted in green.">
+    </video>
     <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>SAMa: Material-aware 3D Selection and Segmentation</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;"><b>Michael Fischer</b>,
@@ -102,7 +172,7 @@
         <a class="mybutton" href="https://arxiv.org/abs/2411.19322">PDF</a>&nbsp;
         <a class="mybutton" href="https://github.com/mfischer-ucl/sama">Code</a>&nbsp;
         <a class="mybutton" href="https://drive.google.com/drive/folders/1RgdWvpP8muvgdkJXW-d6mWtOt-zHbxR4?usp=sharing">Data & Weights</a>&nbsp;
-        <a class="mybutton" href="https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=https%3A%2F%2Farxiv.org%2Fabs%2F2411.19322&btnG=">Cite</a>&nbsp;
+        <a class="mybutton" href="/sama/#citation">Cite</a>&nbsp;
         <a class="mybutton" href="/assets/sama_poster.pdf" download="SAMa_poster.pdf">Poster</a>
         <a class="mybutton" href="/sama">Project Page</a>
       </span>
@@ -160,7 +230,8 @@
     <span style="font-size: 15px;"><b>Michael Fischer</b></span> <br>
       <span style="font-size: 15px;">PhD Thesis, UCL 2025 <span style="color: #C41E3A; font-weight: 600;">(Eurographics PhD Award 2026)</span><br></span>
       <span style="font-size: 11px;">
-        <a class="mybutton" href="/assets/MichaelFischer_PhDThesis_compressed.pdf" download='PhD_Thesis_MichaelFischer.pdf'>PDF</a>
+        <a class="mybutton" href="/assets/MichaelFischer_PhDThesis_compressed.pdf" download='PhD_Thesis_MichaelFischer.pdf'>PDF</a>&nbsp;
+        <a class="mybutton" href="https://www.eg.org/wp/eurographics-awards-programme/phd-award/">Award announcement</a>
       </span>
     </p>
   </li>
@@ -337,3 +408,21 @@
     </span> </p>
   </li>
 </ul>
+
+<script>
+  (() => {
+    const thumbnails = document.querySelectorAll(".publist video.pub-thumb");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updatePlayback = () => {
+      thumbnails.forEach(video => {
+        if (reducedMotion.matches) {
+          video.pause();
+        } else {
+          video.play().catch(() => {});
+        }
+      });
+    };
+    reducedMotion.addEventListener("change", updatePlayback);
+    updatePlayback();
+  })();
+</script>

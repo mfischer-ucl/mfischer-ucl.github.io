@@ -35,7 +35,7 @@ $base0f: #d33682 !default;
    whose aspect ratio differs from 220:140 (e.g. UniLight's square-ish JPG) render
    narrower and drag the adjacent text left. object-fit: cover crops instead of
    stretching the source image. */
-.page__content ul li.pub-item > img.pub-thumb {
+.page__content ul li.pub-item > .pub-thumb {
   min-width: 220px;
   object-fit: cover;
 }
@@ -50,7 +50,7 @@ $base0f: #d33682 !default;
     margin-left: 0 !important;
   }
 
-  .page__content ul li.pub-item > img.pub-thumb {
+  .page__content ul li.pub-item > .pub-thumb {
     display: block !important;
     width: 100% !important;
     height: auto !important;
