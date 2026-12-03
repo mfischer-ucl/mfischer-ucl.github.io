@@ -9,12 +9,20 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  try {
+    var savedTheme = localStorage.getItem('site-theme');
+    if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      document.documentElement.style.colorScheme = 'dark';
+    }
+  } catch (e) {}
 </script>
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css">
 <link rel="stylesheet" href="/assets/css/academicons.css">
+<script src="{{ '/assets/js/theme-toggle.js' | relative_url }}" defer></script>
 
 {% if page.header.image == "/assets/images/network_crop4.jpg" %}
   <script src="{{ '/assets/js/network-banner.js' | relative_url }}" defer></script>

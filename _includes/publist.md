@@ -1,11 +1,38 @@
 <ul class="publist">
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 0 0 0 -38px;">
-    <video id="pointx-thumbnail" class="pub-thumb" poster="/assets/images/thumb_pointx.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="PointX: moving RGB views with consistent albedo and surface normals." style="height: 140px; width: 220px;">
+  <li class="pub-item">
+    <video id="holilight-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_holilight.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="HoliLight: smoothly editing the sun from golden hour to noon across a relit view, 360-degree HDR environment map, ASG lighting globe, and chrome and diffuse spheres." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/holilight/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/thumb_holilight.jpg" alt="HoliLight relit view and 360-degree HDR environment map at top, with ASG lighting globe, chrome sphere, and diffuse sphere at bottom.">
+    </video>
+    <p> <span style="font-size: 20px;"><b>HoliLight: Holistic Lighting Understanding, Estimation, and Editing</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://zzt76.github.io/">Zitian Zhang</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://samsartor.com/">Sam Sartor</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://valentin.deschaintre.fr/">Valentin Deschaintre</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://zhixinshu.github.io/">Zhixin Shu</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://yannickhold.com/">Yannick Hold-Geoffroy</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://jflalonde.ca/">Jean-François Lalonde</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://iliyan.com/">Iliyan Georgiev</a>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/abs/2612.02776">PDF</a>&nbsp;
+        <a class="mybutton" href="https://lvsn.github.io/HoliLight/#video">Video</a>&nbsp;
+        <a class="mybutton" href="https://lvsn.github.io/HoliLight/#bibtex">Cite</a>&nbsp;
+        <a class="mybutton" href="https://lvsn.github.io/HoliLight/">Project Page</a>
+      </span>
+    </p>
+  </li>
+
+  <li class="pub-item">
+    <video id="pointx-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_pointx.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="PointX: moving RGB views with consistent albedo and surface normals." style="height: 140px; width: 220px;">
       <source src="/assets/videos/pointx/thumbnail.mp4" type="video/mp4">
       <img src="/assets/images/thumb_pointx.jpg" alt="PointX RGB view at left, albedo at top right, and surface normals at bottom right.">
     </video>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>PointX: Multi-View Consistent Intrinsics by Querying Surface Points</b></span>
+    <p> <span style="font-size: 20px;"><b>PointX: Multi-View Consistent Intrinsics by Querying Surface Points</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://mlfarinha.github.io/">Miguel Farinha</a>,
@@ -25,9 +52,9 @@
   </li>
 
   {% comment %}
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/thumb_wings.png' alt="WINGS removes objects and inpaints Gaussian splatting scenes." class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>WINGS: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors</b></span>
+    <p> <span style="font-size: 20px;"><b>WINGS: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://noual.github.io/">Noé Lallouet</a>,
@@ -45,9 +72,9 @@
 
   {% endcomment %}
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <img src='/assets/images/thumb_overpainting.png' alt="An apple with a localized purple-fur edit made with Overpainting." class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Overpainting: Localized Context-aware Diffusion Image Editing</b></span>
+  <li class="pub-item">
+    <img src='/assets/images/thumb_overpainting.png' alt="An apple with a localized purple-fur edit made with Overpainting." class="pub-thumb pub-thumb--framed" style="height: 140px; width: 220px;"/>
+    <p> <span style="font-size: 20px;"><b>Overpainting: Localized Context-aware Diffusion Image Editing</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://samsartor.com/">Sam Sartor</a>,
@@ -66,9 +93,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/thumb_fide.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Feature-Guided Diffusion for Non-Differentiable Inverse Rendering</b></span>
+    <p> <span style="font-size: 20px;"><b>Feature-Guided Diffusion for Non-Differentiable Inverse Rendering</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://reality.tf.fau.de/staff/t.ardelean.html">Andrei-Timotei Ardelean</a>,
@@ -84,9 +111,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/thumb_resedit_v2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>ResEdit: Residual Embeddings for Precise Generative Image Editing</b></span>
+    <p> <span style="font-size: 20px;"><b>ResEdit: Residual Embeddings for Precise Generative Image Editing</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://johnberg1.github.io/">Canberk Baykal</a>,
@@ -107,9 +134,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/maoam/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>MAOAM: Unified Object & Material Selection with Vision-Language Models</b></span>
+    <p> <span style="font-size: 20px;"><b>MAOAM: Unified Object & Material Selection with Vision-Language Models</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://jadenpark0.github.io/">Jaden Park</a>,
@@ -131,9 +158,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/unilight/unilight_v2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>UniLight: A Unified Representation for Lighting</b></span>
+    <p> <span style="font-size: 20px;"><b>UniLight: A Unified Representation for Lighting</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://zzt76.github.io/">Zhitian Zhang</a>,
@@ -153,12 +180,12 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <video id="sama-thumbnail" class="pub-thumb" poster="/assets/images/sama/thumbnail-video.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="SAMa: clicking an excavator selects its material, which stays selected as the model rotates." style="height: 140px; width: 220px;">
+  <li class="pub-item">
+    <video id="sama-thumbnail" class="pub-thumb pub-thumb--blend" poster="/assets/images/sama/thumbnail-video.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="SAMa: clicking an excavator selects its material, which stays selected as the model rotates." style="height: 140px; width: 220px;">
       <source src="/assets/videos/sama/thumbnail.mp4" type="video/mp4">
       <img src="/assets/images/sama/thumbnail-video.jpg" alt="An excavator with its selected material highlighted in green.">
     </video>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>SAMa: Material-aware 3D Selection and Segmentation</b></span>
+    <p> <span style="font-size: 20px;"><b>SAMa: Material-aware 3D Selection and Segmentation</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;"><b>Michael Fischer</b>,
           <a style="text-decoration:none; color:inherit;" href="https://iliyan.com/">Iliyan Georgiev</a>,
@@ -179,9 +206,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/materialistic2/thumbnail2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Fine-Grained Spatially Varying Material Selection in Images</b></span>
+    <p> <span style="font-size: 20px;"><b>Fine-Grained Spatially Varying Material Selection in Images</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://webdiis.unizar.es/~juliagv/">Julia Guerrero-Viu</a>,
@@ -202,9 +229,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/higherorder/thumb.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Stochastic Gradient Estimation for Higher-order Differentiable Rendering
+    <p> <span style="font-size: 20px;"><b>Stochastic Gradient Estimation for Higher-order Differentiable Rendering
 </b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
@@ -223,9 +250,9 @@
       </span> </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/ucl_logo2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Efficient and Accurate Optimization in Inverse Rendering and Computer Graphics</b></span>
+    <p> <span style="font-size: 20px;"><b>Efficient and Accurate Optimization in Inverse Rendering and Computer Graphics</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;"><b>Michael Fischer</b></span> <br>
       <span style="font-size: 15px;">PhD Thesis, UCL 2025 <span style="color: #C41E3A; font-weight: 600;">(Eurographics PhD Award 2026)</span><br></span>
@@ -236,9 +263,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <img src='/assets/images/zerograds/thumbnail2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Zero Grads: Learning Local Surrogate Losses for Non-Differentiable Graphics</b></span>
+  <li class="pub-item">
+    <img src='/assets/images/zerograds/thumbnail2.png' class="pub-thumb pub-thumb--framed" style="height: 140px; width: 220px;"/>
+    <p> <span style="font-size: 20px;"><b>Zero Grads: Learning Local Surrogate Losses for Non-Differentiable Graphics</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;"><b>Michael Fischer</b>,
           <a style="text-decoration:none; color:inherit;" href="https://www.homepages.ucl.ac.uk/~ucactri/">Tobias Ritschel</a>
@@ -253,9 +280,9 @@
       </span> </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/neuralbounding/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Neural Bounding</b></span>
+    <p> <span style="font-size: 20px;"><b>Neural Bounding</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <a style="text-decoration:none; color:inherit;" href="https://wenxin-liu.github.io/">Wenxin Liu</a>,
@@ -272,9 +299,9 @@
       </span> </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/nerf_analogies/nerfanalogies_thumb1.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b> NeRF Analogies: Example-Based Visual Attribute Transfer for NeRFs </b></span>
+    <p> <span style="font-size: 20px;"><b> NeRF Analogies: Example-Based Visual Attribute Transfer for NeRFs </b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <b>Michael Fischer</b>,
@@ -295,9 +322,9 @@
       </span> </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/news/200x200/egdc24.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Advanced Optimization for Machine Learning in Computer Graphics</b></span>
+    <p> <span style="font-size: 20px;"><b>Advanced Optimization for Machine Learning in Computer Graphics</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;">
           <b>Michael Fischer</b>
@@ -308,9 +335,9 @@
       </span> </p>
   </li>  
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/prdpt/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Plateau-Reduced Differentiable Path Tracing</b></span> <br>
+    <p> <span style="font-size: 20px;"><b>Plateau-Reduced Differentiable Path Tracing</b></span> <br>
       <span style="font-size: 15px;"><b>Michael Fischer</b>,
           <a style="text-decoration:none; color:inherit;" href="https://www.homepages.ucl.ac.uk/~ucactri/">Tobias Ritschel</a>
       </span> <br>
@@ -326,9 +353,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/learning2learn/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Learning to Learn and Sample BRDFs</b></span> <br>
+    <p> <span style="font-size: 20px;"><b>Learning to Learn and Sample BRDFs</b></span> <br>
       <span style="font-size: 15px;"><a style="text-decoration:none; color:inherit;" href="https://ryushinn.github.io/">Chen Liu</a>, <b>Michael Fischer</b>,
           <a style="text-decoration:none; color:inherit;" href="https://www.homepages.ucl.ac.uk/~ucactri/">Tobias Ritschel</a>
       </span> <br>
@@ -343,9 +370,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
       <img src='/assets/images/metappearance/thumbnail.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-      <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>Metappearance: Meta-Learning for Visual Appearance Reproduction</b></span> <br>
+      <p> <span style="font-size: 20px;"><b>Metappearance: Meta-Learning for Visual Appearance Reproduction</b></span> <br>
         <span style="font-size: 15px;"><b>Michael Fischer</b>,
             <a style="text-decoration:none; color:inherit;" href="https://www.homepages.ucl.ac.uk/~ucactri/">Tobias Ritschel</a>
         </span> <br>
@@ -360,9 +387,9 @@
       </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <img src='/assets/images/nicer_thumb2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px;"><b>NICER: Aesthetic Image Enhancement with Humans in the Loop</b></span> <br>
+  <li class="pub-item">
+    <img src='/assets/images/nicer_thumb2.png' class="pub-thumb pub-thumb--framed" style="height: 140px; width: 220px;"/>
+    <p> <span style="font-size: 20px;"><b>NICER: Aesthetic Image Enhancement with Humans in the Loop</b></span> <br>
       <span style="font-size: 15px;"><b>Michael Fischer</b>,
         <a style="text-decoration:none; color:inherit;" href="https://www.informatik.uni-wuerzburg.de/datascience/staff/kobs">Konstantin Kobs</a>,
         <a style="text-decoration:none; color:inherit;" href="https://www.informatik.uni-wuerzburg.de/datascience/staff/hotho">Andreas Hotho</a>
@@ -377,9 +404,9 @@
     </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
-    <img src='/assets/images/thumb_msc2.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px; display: block; margin-top: -10px; line-height: 22px"><b>Using Neural Networks as a Metric Towards Optimal Automated Image Enhancement</b></span>
+  <li class="pub-item">
+    <img src='/assets/images/thumb_msc2.png' class="pub-thumb pub-thumb--framed" style="height: 140px; width: 220px;"/>
+    <p> <span style="font-size: 20px; display: block; line-height: 24px"><b>Using Neural Networks as a Metric Towards Optimal Automated Image Enhancement</b></span>
     <span style="font-size: 15px;"><b>Michael Fischer</b>,
       <a style="text-decoration:none; color:inherit;" href="https://www.informatik.uni-wuerzburg.de/datascience/staff/kobs">Konstantin Kobs</a>,
       <a style="text-decoration:none; color:inherit;" href="https://www.informatik.uni-wuerzburg.de/datascience/staff/hotho">Andreas Hotho</a>,
@@ -392,9 +419,9 @@
     </span> </p>
   </li>
 
-  <li class="pub-item" style="display: flex; justify-content: left; align-items: center; margin: 40px 0 0 -38px;">
+  <li class="pub-item">
     <img src='/assets/images/thumb_bsc.png' class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p style="margin: 0 0 0 20px;"> <span style="font-size: 20px; display: block; margin-top: -10px; line-height: 22px"><b>COSMOPALS: Component Simulation Model for Pulse-Shape Analysis in Positron Annihilation Lifetime Spectroscopy</b></span>
+    <p> <span style="font-size: 20px; display: block; line-height: 24px"><b>COSMOPALS: Component Simulation Model for Pulse-Shape Analysis in Positron Annihilation Lifetime Spectroscopy</b></span>
     <br style="display: block; margin-top: -3px">
     <span style="font-size: 15px;"><b>Michael Fischer</b>,
       Danny Petschke,
