@@ -206,6 +206,24 @@ $base0f: #d33682 !default;
   vertical-align: middle;
 }
 
+@media (max-width: 600px) {
+  .greedy-nav a.site-title {
+    margin-inline-end: 0.5rem;
+  }
+
+  .theme-toggle {
+    margin-inline-end: 0.25rem;
+  }
+
+  .greedy-nav .visible-links a {
+    margin: 0 0.5rem;
+  }
+
+  .greedy-nav .search__toggle {
+    margin-inline: 0.35rem;
+  }
+}
+
 .theme-toggle:focus {
   outline: none;
 }
