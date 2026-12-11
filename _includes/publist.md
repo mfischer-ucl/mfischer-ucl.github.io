@@ -1,6 +1,31 @@
 <ul class="publist">
 
   <li class="pub-item">
+    <video id="judge-edit-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_judge_edit.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="A Judge Is All You Need: one input photo edited across Local Edit, Relighting, Reposing, and Reframing, each paired with its condition and judge." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/judge_edit/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/thumb_judge_edit.jpg" alt="A Judge Is All You Need: photo edited with a shiny gold sequin top alongside its trimap condition and Region judge.">
+    </video>
+    <p> <span style="font-size: 20px;"><b>A Judge Is All You Need: Adding Control to Editing Models without Paired Data</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://ryushinn.github.io/">Chen Liu</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://iliyan.com/">Iliyan Georgiev</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://afruehstueck.github.io/">Anna Frühstück</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://www.homepages.ucl.ac.uk/~ucactri/">Tobias Ritschel</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://samsartor.com/">Sam Sartor</a>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/abs/2612.17229">PDF</a>&nbsp;
+        <a class="mybutton" href="https://ryushinn.github.io/judge-edit/#video">Video</a>&nbsp;
+        <a class="mybutton" href="https://ryushinn.github.io/judge-edit/#bibtex">Cite</a>&nbsp;
+        <a class="mybutton" href="https://ryushinn.github.io/judge-edit/">Project Page</a>
+      </span>
+    </p>
+  </li>
+
+  <li class="pub-item">
     <video id="holilight-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_holilight.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="HoliLight: smoothly editing the sun from golden hour to noon across a relit view, 360-degree HDR environment map, ASG lighting globe, and chrome and diffuse spheres." style="height: 140px; width: 220px;">
       <source src="/assets/videos/holilight/thumbnail.mp4" type="video/mp4">
       <img src="/assets/images/thumb_holilight.jpg" alt="HoliLight relit view and 360-degree HDR environment map at top, with ASG lighting globe, chrome sphere, and diffuse sphere at bottom.">
