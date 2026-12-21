@@ -1,6 +1,27 @@
 <ul class="publist">
 
   <li class="pub-item">
+    <video id="wings-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_wings.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="WINGS 3D Gaussian splatting inpainting: 3D orbiting wiper comparison on a striped tablecloth scene, sweeping between the input wooden activity cube and the inpainted table." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/wings/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/thumb_wings.jpg" alt="WINGS 3D Gaussian splatting inpainting comparison on a striped tablecloth scene: input with wooden activity cube on the left and inpainted tablecloth on the right.">
+    </video>
+    <p> <span style="font-size: 20px;"><b>WINGS: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://noual.github.io/">Noé Lallouet</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://portfolio.exppad.com/research.html">Élie Michel</a>
+      </span> <br>
+      <span style="font-size: 15px;">ICLR 2027<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/pdf/2609.37816">PDF</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/abs/2609.37816">arXiv</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/bibtex/2609.37816">Cite</a>
+      </span>
+    </p>
+  </li>
+
+  <li class="pub-item">
     <video id="judge-edit-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_judge_edit.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="A Judge Is All You Need: one input photo edited across Local Edit, Relighting, Reposing, and Reframing, each paired with its condition and judge." style="height: 140px; width: 220px;">
       <source src="/assets/videos/judge_edit/thumbnail.mp4" type="video/mp4">
       <img src="/assets/images/thumb_judge_edit.jpg" alt="A Judge Is All You Need: photo edited with a shiny gold sequin top alongside its trimap condition and Region judge.">
@@ -75,27 +96,6 @@
       </span>
     </p>
   </li>
-
-  {% comment %}
-  <li class="pub-item">
-    <img src='/assets/images/thumb_wings.png' alt="WINGS removes objects and inpaints Gaussian splatting scenes." class="pub-thumb" style="height: 140px; width: 220px;"/>
-    <p> <span style="font-size: 20px;"><b>WINGS: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors</b></span>
-    <br style="display: block; margin-top: -3px">
-    <span style="font-size: 15px;">
-          <a style="text-decoration:none; color:inherit;" href="https://noual.github.io/">Noé Lallouet</a>,
-          <b>Michael Fischer</b>,
-          <a style="text-decoration:none; color:inherit;" href="https://portfolio.exppad.com/research.html">Élie Michel</a>
-      </span> <br>
-      <span style="font-size: 15px;">arXiv preprint<br></span>
-      <span style="font-size: 11px;">
-        <a class="mybutton" href="https://arxiv.org/pdf/2609.37816">PDF</a>&nbsp;
-        <a class="mybutton" href="https://arxiv.org/abs/2609.37816">arXiv</a>&nbsp;
-        <a class="mybutton" href="https://arxiv.org/bibtex/2609.37816">Cite</a>
-      </span>
-    </p>
-  </li>
-
-  {% endcomment %}
 
   <li class="pub-item">
     <img src='/assets/images/thumb_overpainting.png' alt="An apple with a localized purple-fur edit made with Overpainting." class="pub-thumb pub-thumb--framed" style="height: 140px; width: 220px;"/>
