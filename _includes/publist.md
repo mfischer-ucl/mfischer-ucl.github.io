@@ -1,6 +1,29 @@
 <ul class="publist">
 
   <li class="pub-item">
+    <video id="rgbx-sr-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_rgbx_sr.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="RGBX-SR RGB-guided intrinsic super-resolution: side-by-side animated wipe comparisons of 4K surface normals on an iguana and 6K depth in a greenhouse, contrasting LR 880px inputs against RGBX-SR outputs." style="height: 140px; width: 220px;">
+      <source src="/assets/videos/rgbx_sr/thumbnail.mp4" type="video/mp4">
+      <img src="/assets/images/thumb_rgbx_sr.jpg" alt="RGBX-SR side-by-side wipe comparison: 4K surface normals on an iguana and 6K depth in a greenhouse comparing LR 880px against Ours 4K and 6K.">
+    </video>
+    <p> <span style="font-size: 20px;"><b>RGBX-SR: RGB-Guided Intrinsic Super-Resolution</b></span>
+    <br style="display: block; margin-top: -3px">
+    <span style="font-size: 15px;">
+          <a style="text-decoration:none; color:inherit;" href="https://gzhihongwei.github.io/">George Z. Wei</a>,
+          <b>Michael Fischer</b>,
+          <a style="text-decoration:none; color:inherit;" href="https://krsingh.cs.ucdavis.edu/">Krishna Kumar Singh</a>,
+          <a style="text-decoration:none; color:inherit;" href="https://gorokee.github.io/jsyoon/">Jae Shin Yoon</a>
+      </span> <br>
+      <span style="font-size: 15px;">arXiv preprint<br></span>
+      <span style="font-size: 11px;">
+        <a class="mybutton" href="https://arxiv.org/pdf/2612.41449">PDF</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/abs/2612.41449">arXiv</a>&nbsp;
+        <a class="mybutton" href="https://arxiv.org/bibtex/2612.41449">Cite</a>&nbsp;
+        <a class="mybutton" href="https://gzhihongwei.github.io/rgbx-sr/">Project Page</a>
+      </span>
+    </p>
+  </li>
+
+  <li class="pub-item">
     <video id="wings-thumbnail" class="pub-thumb pub-thumb--framed" poster="/assets/images/thumb_wings.jpg" width="440" height="280" muted loop playsinline preload="none" aria-label="WINGS 3D Gaussian splatting inpainting: 3D orbiting wiper comparison on a striped tablecloth scene, sweeping between the input wooden activity cube and the inpainted table." style="height: 140px; width: 220px;">
       <source src="/assets/videos/wings/thumbnail.mp4" type="video/mp4">
       <img src="/assets/images/thumb_wings.jpg" alt="WINGS 3D Gaussian splatting inpainting comparison on a striped tablecloth scene: input with wooden activity cube on the left and inpainted tablecloth on the right.">
